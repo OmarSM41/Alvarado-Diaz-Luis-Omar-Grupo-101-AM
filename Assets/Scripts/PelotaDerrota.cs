@@ -4,7 +4,7 @@ public class PelotaDerrota : MonoBehaviour
 {
     private Vector2 respawnPoint;
     private Rigidbody2D rb;
-    public moverJugador jugadorScript;
+    public ShipController jugadorScript;
     public void ResetearPosicion()
     {
         transform.position = respawnPoint;
@@ -31,12 +31,12 @@ public class PelotaDerrota : MonoBehaviour
         GameObject jugadorObjeto = GameObject.FindWithTag("Player");
         if (jugadorObjeto != null)
         {
-            jugadorScript = jugadorObjeto.GetComponent<moverJugador>();
+            jugadorScript = jugadorObjeto.GetComponent<ShipController>();
         }
 
         if (jugadorScript == null)
         {
-            Debug.LogError("Error: No se pudo encontrar el script 'moverJugador'.");
+            Debug.LogError("Error");
         }
     }
 

@@ -2921,8 +2921,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 62899f850307741f2a39c98a8b639597, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.PlayerInput
-  m_Actions: {fileID: -944628639613478452, guid: 74fb6fde82badf946b79a4245a39b309, type: 3}
-  m_NotificationBehavior: 0
+  m_Actions: {fileID: -944628639613478452, guid: 606efc1ed15b21a4cad40968205663d2, type: 3}
+  m_NotificationBehavior: 2
   m_UIInputModule: {fileID: 0}
   m_DeviceLostEvent:
     m_PersistentCalls:
@@ -2933,10 +2933,42 @@ MonoBehaviour:
   m_ControlsChangedEvent:
     m_PersistentCalls:
       m_Calls: []
-  m_ActionEvents: []
+  m_ActionEvents:
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1432951728}
+        m_TargetAssemblyTypeName: ShipController, Assembly-CSharp
+        m_MethodName: OnMove
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: ffae73aa-8a8a-47df-b4f0-cf340445eb81
+    m_ActionName: 'Player/Move[/Keyboard/a,/Keyboard/d]'
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1432951728}
+        m_TargetAssemblyTypeName: ShipController, Assembly-CSharp
+        m_MethodName: OnThrust
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 9ca4efe8-1167-4475-8f66-dac582ce2998
+    m_ActionName: 'Player/Thrust[/Keyboard/space]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
-  m_DefaultActionMap: Move
+  m_DefaultActionMap: Player
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
 --- !u!114 &1432951728
@@ -2951,8 +2983,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3f4e68a89d976bc44b7d9146e1ce3fc1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::moverJugador
-  velocidad: 10
-  fuerza: 10
+  thrustForce: 150
+  lateralForce: 75
+  thrusterRenderer: {fileID: 1432951723}
+  activeColor: {r: 0.9818654, g: 1, b: 0, a: 1}
+  inactiveColor: {r: 0, g: 0, b: 1, a: 1}
   pelotaScript: {fileID: 0}
 --- !u!114 &1432951729
 MonoBehaviour:
